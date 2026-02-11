@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hexora Developers - Software Development Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+ 
+</head>
+<body>
+
+  <div class="site-notice">
+  🚀 Our website is currently being enhanced. Some features may be temporarily unavailable.
+</div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">
+          <img src="assets/images/hexora.png" style="width: 29px; height: 29px; color: white;"></img>
+        </div>
+        <span class="logo-text gradient-text">HEXORA</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#process">Process</a></li>
+      </ul>
+      
+      <a href="#contact" class="nav-cta">Contact Us</a>
+      
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <i data-lucide="menu" style="width: 24px; height: 24px;"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg grid-pattern">
+      <div class="blob hero-blob-1"></div>
+      <div class="blob hero-blob-2"></div>
+    </div>
+    
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i data-lucide="sparkles" style="width: 16px; height: 16px; color: #a78bfa;"></i>
+        <span>Premium Website Development Services</span>
+      </div>
+      
+      <h1>
+        We Build<br>
+        <span class="gradient-text">Digital Excellence</span>
+      </h1>
+      
+      <p>Transform your ideas into powerful digital solutions. We craft modern, secure, and scalable websites and applications that drive business growth.</p>
+      
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">
+          Start Your Project
+          <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
+        </a>
+        <a href="#projects" class="btn-secondary">
+          <i data-lucide="play" style="width: 18px; height: 18px;"></i>
+          View Our Work
+        </a>
+      </div>
+      
+      <div class="hero-stats">
+        <div class="stat-item">
+          <h3>25+</h3>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="stat-item">
+          <h3>20+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+          <h3>5+</h3>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-item">
+          <h3>24/7</h3>
+          <p>Support</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <i data-lucide="chevron-down" style="width: 24px; height: 24px; color: #8b5cf6;"></i>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="section-header fade-in">
+      <span class="section-badge">Our Services</span>
+      <h2>What We <span class="gradient-text">Offer</span></h2>
+      <p>From concept to deployment, we provide end-to-end Website development services tailored to your business needs.</p>
+    </div>
+    
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(6, 182, 212, 0.1));">
+          <i data-lucide="globe" style="width: 28px; height: 28px; color: #3b82f6;"></i>
+        </div>
+        <h3>Web Development</h3>
+        <p>Custom websites built with modern technologies like React, Next.js, and Node.js for optimal performance.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(168, 85, 247, 0.1));">
+          <i data-lucide="shopping-cart" style="width: 28px; height: 28px; color: #8b5cf6;"></i>
+        </div>
+        <h3>E-Commerce Solutions</h3>
+        <p>Full-featured online stores with secure payment integration, inventory management, and analytics.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(244, 63, 94, 0.1));">
+          <i data-lucide="smartphone" style="width: 28px; height: 28px; color: #ec4899;"></i>
+        </div>
+        <h3>Mobile Apps</h3>
+        <p>Cross-platform mobile applications using React Native and Flutter for iOS and Android.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(245, 158, 11, 0.1));">
+          <i data-lucide="palette" style="width: 28px; height: 28px; color: #f97316;"></i>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>Beautiful, intuitive interfaces designed with user experience at the forefront using Figma.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.2), rgba(16, 185, 129, 0.1));">
+          <i data-lucide="code-2" style="width: 28px; height: 28px; color: #22c55e;"></i>
+        </div>
+        <h3>Custom Software</h3>
+        <p>Tailored software solutions to automate your business processes and increase efficiency.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(59, 130, 246, 0.1));">
+          <i data-lucide="cloud" style="width: 28px; height: 28px; color: #0ea5e9;"></i>
+        </div>
+        <h3>Graphic Designing</h3>
+        <p>Professional graphic design services focused on branding, visual identity, and modern digital creatives.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.1));">
+          <i data-lucide="database" style="width: 28px; height: 28px; color: #6366f1;"></i>
+        </div>
+        <h3>Database Solutions</h3>
+        <p>Robust database architecture and management for optimal data storage and retrieval.</p>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon" style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(249, 115, 22, 0.1));">
+          <i data-lucide="shield" style="width: 28px; height: 28px; color: #ef4444;"></i>
+        </div>
+        <h3>Cyber Security</h3>
+        <p>Comprehensive security audits and implementation to protect your digital assets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="why">
+    <div class="why-content">
+      <div class="why-left fade-in">
+        <span class="section-badge">Why Choose Us</span>
+        <h2>Why Businesses <span class="gradient-text">Trust Hexora</span></h2>
+        <p>We do not just build software; we build partnerships. Our commitment to excellence and client satisfaction sets us apart.</p>
+        
+        <ul class="feature-list">
+          <li>
+            <i data-lucide="check-circle-2" style="width: 20px; height: 20px;"></i>
+            <span>Transparent communication throughout the project</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" style="width: 20px; height: 20px;"></i>
+            <span>Flexible engagement models to suit your needs</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" style="width: 20px; height: 20px;"></i>
+            <span>Competitive pricing without hidden costs</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" style="width: 20px; height: 20px;"></i>
+            <span>Post-launch maintenance and support</span>
+          </li>
+        </ul>
+        
+        <a href="#contact" class="btn-primary" style="margin-top: 30px;">
+          Get Free Consultation
+        </a>
+      </div>
+      
+      <div class="why-grid fade-in">
+        <div class="why-card">
+          <span class="badge">2x Faster</span>
+          <i data-lucide="zap" style="width: 28px; height: 28px;"></i>
+          <h4>Fast Delivery</h4>
+          <p>We deliver projects on time without compromising on quality.</p>
+        </div>
+        
+        <div class="why-card">
+          <span class="badge">100% Secure</span>
+          <i data-lucide="shield" style="width: 28px; height: 28px;"></i>
+          <h4>Secure & Reliable</h4>
+          <p>Security is built into every project we develop.</p>
+        </div>
+        
+        <div class="why-card">
+          <span class="badge">15+ Experts</span>
+          <i data-lucide="users" style="width: 28px; height: 28px;"></i>
+          <h4>Expert Team</h4>
+          <p>Experienced developers dedicated to your success.</p>
+        </div>
+        
+        <div class="why-card">
+          <span class="badge">Always On</span>
+          <i data-lucide="clock" style="width: 28px; height: 28px;"></i>
+          <h4>24/7 Support</h4>
+          <p>Round-the-clock support for your business.</p>
+        </div>
+        
+        <div class="why-card">
+          <span class="badge">Personal Touch</span>
+          <i data-lucide="headphones" style="width: 28px; height: 28px;"></i>
+          <h4>Dedicated Manager</h4>
+          <p>Get a dedicated project manager for your project.</p>
+        </div>
+        
+        <div class="why-card">
+          <span class="badge">Zero Bugs</span>
+          <i data-lucide="award" style="width: 28px; height: 28px;"></i>
+          <h4>Quality Assurance</h4>
+          <p>Rigorous testing ensures bug-free deliverables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-header fade-in">
+      <span class="section-badge">Our Portfolio</span>
+      <h2>Featured <span class="gradient-text">Projects</span></h2>
+      <p>Explore our latest work and see how we have helped businesses transform their digital presence.</p>
+    </div>
+    
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/pashasports.png" alt="E-Commerce Platform">
+          <span class="project-category">Web Development</span>
+        </div>
+        <div class="project-content">
+          <h3>E-Commerce Platform</h3>
+          <p>A full-featured online shopping platform with payment integration and analytics.</p>
+          <div class="tech-stack">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>JS</span>
+            <span>Tailwind</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Exceptional work! The platform exceeded our expectations."</p>
+            <div class="client">- Pasha Sports</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/bosswear.png" alt="Healthcare System">
+          <span class="project-category">Web Development</span>
+        </div>
+        <div class="project-content">
+          <h3>E-Commerce sit</h3>
+          <p>Boss Wear Group website developed via Web Excel with a modern product layout.</p>
+          <div class="tech-stack">
+            <span>Node.js</span>
+            <span>MYSQL</span>
+            <span>PHP</span>
+            <span>jQuery</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Professional team with excellent technical skills."</p>
+            <div class="client">- Boss wear group</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/redpearl.png" alt="Real Estate">
+          <span class="project-category">Website</span>
+        </div>
+        <div class="project-content">
+          <h3>Sports site</h3>
+          <p>Designed and developed the Red Pearl Company website through Web Excel with a clean, responsive product showcase.</p>
+          <div class="tech-stack">
+            <span>Node.js</span>
+            <span>jQuery</span>
+            <span>MySQL</span>
+            <span>Google Maps</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Great attention to detail and user experience."</p>
+            <div class="client">- Red pearl company</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/elivex.png" alt="Food Delivery">
+          <span class="project-category">Website in progress</span>
+        </div>
+        <div class="project-content">
+          <h3>Sports Websites</h3>
+          <p>Cross-platform app for Sports product ordering with real-time tracking.</p>
+          <div class="tech-stack">
+            <span>CSS3</span>
+            <span>JS</span>
+            <span>Node.js</span>
+            <span>CDN</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Delivered on time with outstanding quality."</p>
+            <div class="client">- Elivex</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/addwings.png" alt="Education">
+          <span class="project-category">Website</span>
+        </div>
+        <div class="project-content">
+          <h3>Corporate Website</h3>
+          <p>Designed and developed the Add Wings Trading website with a clean, responsive layout.</p>
+          <div class="tech-stack">
+            <span>HTML5</span>
+            <span>Php</span>
+            <span>Js</span>
+            <span>CSS3</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Transformed our teaching methodology completely."</p>
+            <div class="client">- Add Wings Trading</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="assets/images/calculator.png" alt="Dashboard">
+          <span class="project-category">Web application</span>
+        </div>
+        <div class="project-content">
+          <h3>Gym Fitness Calculator</h3>
+          <p>A fitness-focused web tool designed to calculate and track gym and health metrics easily.</p>
+          <div class="tech-stack">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JS</span>
+            <span>Blogger</span>
+          </div>
+          <div class="project-review">
+            <div class="stars">
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+              <i data-lucide="star"></i>
+            </div>
+            <p>"Beautiful design with powerful functionality."</p>
+            <div class="client">- gymfitnesscalculatorhub.blogspot</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team">
+    <div class="section-header fade-in">
+      <span class="section-badge">Our Team</span>
+      <h2>Meet the <span class="gradient-text">Experts</span></h2>
+      <p>Our talented team of developers, designers, and strategists are passionate about delivering excellence.</p>
+    </div>
+    
+    <div class="team-grid">
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/Me.jpg" alt="Muhammad Ismail">
+          <div class="team-social">
+            <a href="https://www.linkedin.com/in/ismail-jutt-b069403aa/"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="https://ismailjutt-25.github.io/Portfolio/"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="https://github.com/IsmailJutt-25"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:ismail30apr@"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Muhammad Ismail</h3>
+              <p class="role">Founder & CEO</p>
+            </div>
+            <span class="specialty">Full Stack</span>
+          </div>
+          <p class="bio">Full-Stack Developer with 6+ years of experience, including 3+ years in web development, specializing in clean UI/UX, modern web design, and technologies like HTML, CSS, JavaScript, PHP, React, Node.js, SQL, and Tailwind..</p>
+        </div>
+      </div>
+      
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/Mehar.png" alt="Mehar Sufyan">
+          <div class="team-social">
+            <a href="https://pk.linkedin.com/in/muhammad-sufyan-5726803aa"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="https://midnightblue-wolverine-598260.hostingersite.com/index.html#home"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:ali@hexora.dev"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Mehar Sufyan</h3>
+              <p class="role">Technical Lead</p>
+            </div>
+            <span class="specialty">Full-Stack</span>
+          </div>
+          <p class="bio">Specialized in building Websites. Grip on Frontend, Backend and Data base and UI/UX designing.</p>
+        </div>
+      </div>
+      
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/Fahad.png" alt="Fahad">
+          <div class="team-social">
+            <a href="#"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:ahmed@hexora.dev"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Fahad</h3>
+              <p class="role">Senior Developer</p>
+            </div>
+            <span class="specialty">Frontend</span>
+          </div>
+          <p class="bio">Creative frontend developer with a passion for beautiful UI/UX and Experts in Web Designing(Graphic Designing) and SEO Ranking. Award-winning designer creating intuitive and visually stunning user experiences.</p>
+        </div>
+      </div>
+      
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/Sadia.jpg" alt="Sadia Shabeer">
+          <div class="team-social">
+            <a href="#"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:sara@hexora.dev"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Sadia Shabeer</h3>
+              <p class="role">Wordpress Developer</p>
+            </div>
+            <span class="specialty">Wordpress</span>
+          </div>
+          <p class="bio">Expert WordPress solutions for modern businesses, from custom design to advanced functionality.
+Ensuring speed, security, and long-term scalability.</p>
+        </div>
+      </div>
+      
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/Abdulrehman.jpg" alt="Abdul Rehman">
+          <div class="team-social">
+            <a href="#"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:usman@hexora.dev"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Abdul Rehman</h3>
+              <p class="role">Junior Developer</p>
+            </div>
+            <span class="specialty">Frontend</span>
+          </div>
+          <p class="bio">Skilled Front-End Developer passionate about building neat, modern, and intuitive user experiences.</p>
+        </div>
+      </div>
+      
+      <div class="team-card fade-in">
+        <div class="team-image">
+          <img src="assets/images/kashaf.png" alt="kashaf">
+          <div class="team-social">
+            <a href="#"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="code-2" style="width: 18px; height: 18px;"></i></a>
+            <a href="#"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+            <a href="mailto:fatima@hexora.dev"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="header">
+            <div>
+              <h3>Kashaf</h3>
+              <p class="role">Junior Wordpress</p>
+            </div>
+            <span class="specialty">Wordpress</span>
+          </div>
+          <p class="bio">WordPress solutions for modern businesses, from custom design to ultra basic functionality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="process">
+    <div class="section-header fade-in">
+      <span class="section-badge">Our Process</span>
+      <h2>How We <span class="gradient-text">Work</span></h2>
+      <p>Our proven 5-step process ensures transparent communication and successful project delivery every time.</p>
+    </div>
+    
+    <div class="process-steps">
+      <div class="process-card fade-in">
+        <div class="process-number">01</div>
+        <i data-lucide="lightbulb" style="width: 32px; height: 32px;"></i>
+        <h4>Discovery</h4>
+        <p>Understanding your goals and requirements</p>
+        <span class="process-duration">1-3 days</span>
+      </div>
+      
+      <div class="process-card fade-in">
+        <div class="process-number">02</div>
+        <i data-lucide="pen-tool" style="width: 32px; height: 32px;"></i>
+        <h4>Design</h4>
+        <p>Creating stunning mockups and prototypes</p>
+        <span class="process-duration">1-2 days</span>
+      </div>
+      
+      <div class="process-card fade-in">
+        <div class="process-number">03</div>
+        <i data-lucide="code-2" style="width: 32px; height: 32px;"></i>
+        <h4>Development</h4>
+        <p>Building with cutting-edge technologies</p>
+        <span class="process-duration">1-4 days</span>
+      </div>
+      
+      <div class="process-card fade-in">
+        <div class="process-number">04</div>
+        <i data-lucide="check-circle-2" style="width: 32px; height: 32px;"></i>
+        <h4>Testing</h4>
+        <p>Rigorous QA for bug-free delivery</p>
+        <span class="process-duration">1-2 days</span>
+      </div>
+      
+      <div class="process-card fade-in">
+        <div class="process-number">05</div>
+        <i data-lucide="rocket" style="width: 32px; height: 32px;"></i>
+        <h4>Deployment</h4>
+        <p>Launch and ongoing support</p>
+        <span class="process-duration">2-3 days</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+<section id="testimonials">
+  <div class="section-header fade-in">
+    <span class="section-badge">Projects Review</span>
+    <h2>Our <span class="gradient-text">Work Results</span></h2>
+    <p>Here are some of the projects we have successfully delivered and the results achieved.</p>
+  </div>
+  
+  <div class="testimonials-grid">
+
+    <!-- Project 1 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"A powerful e-commerce platform with smooth performance, clean UI, and secure payment integration."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumer.png" alt="Pasha Sports">
+        <div>
+          <h4>Pasha Sports</h4>
+          <p class="role">E-Commerce Platform</p>
+          <p class="company">React • Node • Tailwind</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"A modern product-based website with excellent layout, performance, and professional execution."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumar.png" alt="Boss Wear Group">
+        <div>
+          <h4>Boss Wear Group</h4>
+          <p class="role">E-Commerce Website</p>
+          <p class="company">PHP • MySQL • jQuery</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"Clean, responsive design with strong focus on user experience and product presentation."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumer.png" alt="Red Pearl Company">
+        <div>
+          <h4>Red Pearl Company</h4>
+          <p class="role">Sports Website</p>
+          <p class="company">Node • MySQL • jQuery</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"A scalable sports website delivered with smooth frontend performance and reliable development."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumer.png" alt="Elivex">
+        <div>
+          <h4>Elivex</h4>
+          <p class="role">Sports Platform</p>
+          <p class="company">JS • Node • CDN</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"A professional corporate website that represents the brand clearly across all devices."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumer.png" alt="Add Wings Trading">
+        <div>
+          <h4>Add Wings Trading</h4>
+          <p class="role">Corporate Website</p>
+          <p class="company">HTML • CSS • JS • PHP</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="testimonial-card fade-in">
+      <i data-lucide="quote" class="quote-icon" style="width: 40px; height: 40px; color: #8b5cf6;"></i>
+      <div class="stars">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p>"A lightweight and user-friendly fitness calculator with accurate results and clean UI."</p>
+      <div class="testimonial-author">
+        <img src="assets/images/costumar.png" alt="Gym Fitness Calculator">
+        <div>
+          <h4>Gym Fitness Calculator</h4>
+          <p class="role">Web Application</p>
+          <p class="company">HTML • CSS • JavaScript</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-header fade-in">
+      <span class="section-badge">Contact Us</span>
+      <h2>Let&apos;s Start Your <span class="gradient-text">Project</span></h2>
+      <p>Ready to transform your ideas into reality? Get in touch with us and let&apos;s discuss your project.</p>
+    </div>
+    
+    <div class="contact-content">
+      <div class="contact-info fade-in">
+        <div class="contact-card">
+          <i data-lucide="mail" style="width: 24px; height: 24px;"></i>
+          <div>
+            <h4>Email Us</h4>
+            <p class="value">hello@hexora.dev</p>
+            <p class="desc">We&apos;ll respond within 24 hours</p>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <i data-lucide="phone" style="width: 24px; height: 24px;"></i>
+          <div>
+            <h4>Call Us</h4>
+            <p class="value">+92 329 9669948</p>
+            <p class="desc">Mon-Sat from 9am to 10pm</p>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <i data-lucide="map-pin" style="width: 24px; height: 24px;"></i>
+          <div>
+            <h4>Visit Us</h4>
+            <p class="value">Sialkot, Pakistan</p>
+            <p class="desc">Come say hello at our office</p>
+          </div>
+        </div>
+        
+        <div class="contact-card">
+          <i data-lucide="clock" style="width: 24px; height: 24px;"></i>
+          <div>
+            <h4>Working Hours</h4>
+            <p class="value">24/7 Support</p>
+            <p class="desc">Always here to help you</p>
+          </div>
+        </div>
+        
+        <div class="whatsapp-card">
+          <div style="display: flex; align-items: center; gap: 15px;">
+            <i data-lucide="message-square" style="width: 24px; height: 24px;"></i>
+            <div>
+              <h4>Prefer WhatsApp?</h4>
+              <p class="desc">Chat with us instantly</p>
+            </div>
+          </div>
+          <a href="https://wa.me/923299669948" target="_blank" class="whatsapp-btn">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+      
+      <div class="contact-form fade-in">
+        <h3>Send us a Message</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" name="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" name="phone" placeholder="+92 329 9669948">
+            </div>
+            <div class="form-group">
+              <label>Service Needed</label>
+              <select name="service" required>
+                <option value="">Select a service</option>
+                <option value="web">Web Development</option>
+                <option value="mobile">Mobile App Development</option>
+                <option value="ecommerce">E-Commerce Solution</option>
+                <option value="design">UI/UX Design</option>
+                <option value="custom">Custom Software</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+            <i data-lucide="send" style="width: 18px; height: 18px;"></i>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-icon">
+            <img src="assets/images/hexora.png" style="width: 29px; height: 29px; color: white;"></img>
+          </div>
+          <span class="logo-text gradient-text">HEXORA DEVELOPERS</span>
+        </a>
+        <p>We are a team of passionate developers and designers dedicated to creating exceptional digital experiences that drive business growth.</p>
+        <div class="footer-contact">
+          <div>
+            <i data-lucide="mail" style="width: 18px; height: 18px;"></i>
+            <span>hello@hexora.dev</span>
+          </div>
+          <div>
+            <i data-lucide="phone" style="width: 18px; height: 18px;"></i>
+            <span>+92 329 9669948</span>
+          </div>
+          <div>
+            <i data-lucide="map-pin" style="width: 18px; height: 18px;"></i>
+            <span>Sialkot, Pakistan</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">E-Commerce</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+          <li><a href="#services">Graphic Design</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#team">About Us</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#projects">Portfolio</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="newsletter">
+      <div class="newsletter-content">
+        <div>
+          <h3>Subscribe to our newsletter</h3>
+          <p style="color: var(--text-gray);">Get the latest updates on technology trends and our services.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Hexora Developers. All rights reserved.</p>
+      
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61586680037080" aria-label="Facebook"><i data-lucide="facebook" style="width: 18px; height: 18px;"></i></a>
+        <a href="#" aria-label="Twitter"><i data-lucide="twitter" style="width: 18px; height: 18px;"></i></a>
+        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 18px; height: 18px;"></i></a>
+        <a href="#" aria-label="GitHub"><i data-lucide="github" style="width: 18px; height: 18px;"></i></a>
+      </div>
+      
+      <button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top">
+        <i data-lucide="arrow-up" style="width: 20px; height: 20px;"></i>
+      </button>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
